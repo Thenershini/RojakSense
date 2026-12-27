@@ -118,7 +118,7 @@ Claude helped to write the app, the speed test and this README. The full declara
 
 | Name | Part |
 | --- | --- |
-| Izzati Zahirah binti Mohd Zamri | Data and baseline |
+| Izzati Zahirah binti Mohd Zamri | 	Llama and comparison |
 | Nur Amirah Aleya binti Mohamad Azlan | Qwen |
-| Nur Delia Emysha binti Ahmad Khushairi | Llama and comparison |
-| Thenershini A/P Sevaji | App and performance |
+| Nur Delia Emysha binti Ahmad Khushairi | Data and Baseline |
+| Thenershini A/P Sevaji | App and Deployment |
