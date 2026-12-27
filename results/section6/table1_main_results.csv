@@ -1,0 +1,8 @@
+Model,Accuracy,Macro-F1,95% range (Macro-F1),Invalid
+TF-IDF baseline,0.673,0.669,0.638 to 0.698,0
+Qwen zero-shot,0.577,0.539,0.508 to 0.573,0
+Qwen few-shot,0.604,0.591,0.559 to 0.623,0
+Qwen QLoRA,0.737,0.73,0.702 to 0.758,0
+Llama zero-shot,0.583,0.574,0.542 to 0.605,0
+Llama few-shot,0.628,0.619,0.590 to 0.651,0
+Llama QLoRA,0.725,0.72,0.692 to 0.748,0

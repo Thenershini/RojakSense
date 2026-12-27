@@ -1,0 +1,8 @@
+Model,ms per comment,GPU,Peak GPU memory (GB)
+TF-IDF baseline,0.41,none (CPU),
+Qwen zero-shot,116.88,Tesla T4,6.96
+Qwen few-shot,307.69,Tesla T4,7.97
+Qwen QLoRA,150.18,Tesla T4,7.4
+Llama zero-shot,129.62,Tesla T4,6.66
+Llama few-shot,320.41,Tesla T4,7.64
+Llama QLoRA,160.45,Tesla T4,7.18

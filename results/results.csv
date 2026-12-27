@@ -1,0 +1,9 @@
+model,accuracy,macro_f1,macro_f1_code_mixed,invalid,ms_per_comment
+TF-IDF baseline,0.6734,0.6693,0.6636,0,0.41
+Majority class,0.4262,0.1992,0.2012,0,
+Qwen3-8B zero-shot,0.5768,0.5393,0.434,0,116.88
+Qwen3-8B few-shot,0.6043,0.5909,0.5247,0,307.69
+Qwen3-8B QLoRA,0.7365,0.7305,0.6512,0,150.18
+Llama-3.1-8B zero-shot,0.5829,0.5739,0.5073,0,129.62
+Llama-3.1-8B few-shot,0.6277,0.6193,0.5519,0,320.41
+Llama-3.1-8B QLoRA,0.7253,0.7204,0.6731,0,160.45

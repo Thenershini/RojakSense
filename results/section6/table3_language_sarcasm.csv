@@ -1,0 +1,8 @@
+Model,F1 Malay (n=655),F1 English (n=99),F1 Code-mixed (n=229),Acc sarcastic (n=226),Acc not sarcastic (n=757)
+TF-IDF baseline,0.684,0.556,0.664,0.606,0.694
+Qwen zero-shot,0.563,0.571,0.434,0.593,0.572
+Qwen few-shot,0.609,0.593,0.525,0.54,0.624
+Qwen QLoRA,0.767,0.667,0.651,0.668,0.757
+Llama zero-shot,0.584,0.63,0.507,0.518,0.602
+Llama few-shot,0.639,0.628,0.552,0.602,0.635
+Llama QLoRA,0.747,0.645,0.673,0.664,0.744

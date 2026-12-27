@@ -1,0 +1,11 @@
+# Model files are too big for GitHub
+adapters/
+*.safetensors
+*.zip
+checkpoints/
+
+# Never upload tokens
+.env
+
+__pycache__/
+.ipynb_checkpoints/

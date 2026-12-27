@@ -1,0 +1,8 @@
+setup,mean_ms,median_ms,p95_ms,comments_per_second,peak_gpu_gb,device,same_as_notebook
+TF-IDF baseline,1.92,1.45,3.91,519.89,,CPU,100
+Qwen zero-shot,316.09,314.58,371.14,3.16,6.25,Tesla T4,100
+Qwen few-shot,550.88,545.95,612.44,1.82,6.31,Tesla T4,100
+Qwen QLoRA,456.25,441.55,549.29,2.19,6.42,Tesla T4,100
+Llama zero-shot,349.97,362.82,396.51,2.86,5.89,Tesla T4,99
+Llama few-shot,593.11,591.4,629.36,1.69,5.94,Tesla T4,100
+Llama QLoRA,458.8,469.75,520.1,2.18,6.06,Tesla T4,100

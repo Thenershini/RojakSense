@@ -1,0 +1,17 @@
+﻿id,text,label,lang_id,sarcasm,Qwen,Llama,result
+37414,"@user Kalau tak terjual, memang dia bagi impact economic recessions. If too much supply vs demand, credit crisis akan jadi. So inisiatif ni dia mcm gov tak tlg ni mati mak, kalau tolong kena kata ja haha",negative,cm,sarc,negative,negative,both correct
+29143,Solatlah spt yg dianjurkan..rapatkan saf. Biarkan mereka di luar sana dgn cara mrk..mohonlah padaNya keselamatan dan perlindungan.,positive,my,notsarc,positive,positive,both correct
+30654,God please help amen...ohm,positive,en,notsarc,positive,positive,both correct
+30878,semua kn keluar sbb tu bangunan org punya.kt yg rasa merempat blh keluar,negative,my,notsarc,negative,negative,both correct
+38068,orang kl ok ketu banjir kilat ke,positive,my,sarc,neutral,neutral,both wrong
+36511,hahahahah... dunia.. dunia...,positive,my,sarc,neutral,neutral,both wrong
+29762,when government people come and when citizen arrived..we pay tax authority to protect and safe us..but here citizen safe each others then all come.,negative,en,sarc,positive,positive,both wrong
+37388,Expected to be that low due to multiple global economic crisis including the unresolved US-China trade tensions and geopolitical uncertainties. Jangan laa bising & blame gov je instead invest la kat tempat lain jugak.. Tan Sri Zeti tau la apa dia buat.. #justsaying 💁‍♂️🙇‍♂️,negative,cm,sarc,positive,positive,both wrong
+31315,Malaysia ni punya la kaya dgn hasil bumi. Tp hmmm...,positive,my,sarc,negative,positive,only Llama correct
+37223,"Pergerakan besar-besaran tersebut telah berlaku ketika negara menjadi tuan rumah Sukan Komanwel, terdiri daripada ketidaktaatan, demonstrasi, rusuhan dan aktivisme dalam talian, yang membabitkan ribuan rakyat di seluruh Malaysia yang menentang kerajaan Barisan Nasional (BN).",neutral,my,notsarc,negative,neutral,only Llama correct
+37723,"@user Thanks,Melanie. No news yet but we are close to finalising a high court application. Have you signed our petition and are you receiving updates? We are asking for letters/emails and a follow up phone call to David Coleman. Also are you available for our 19 Jan day of protest?",neutral,en,notsarc,positive,neutral,only Llama correct
+33513,Knapa la org tak berfikir nyata dari mula PM pegang negara.. Lupa dah ka yg PM adalah Pm yg ptama mbaca doa utk rakyatnya... Btapa bsrnya dugaan PM..,negative,my,notsarc,positive,negative,only Llama correct
+31219,leni pun panas...hujan pun jarang2x,neutral,my,notsarc,neutral,negative,only Qwen correct
+33429,ha hat ni aku stju......pi jga pusat kuarantin ka...cac ka...ada jgk faedah,positive,my,notsarc,positive,negative,only Qwen correct
+38414,"Baca tl psl covid, vaksin, new varian, psl banjir pasal bencana pun boleh bawakk stress tau dak. Mcmanaaa mental health nak kuattt",negative,cm,notsarc,negative,positive,only Qwen correct
+33062,sama geng tak ada kes.,negative,my,sarc,negative,neutral,only Qwen correct

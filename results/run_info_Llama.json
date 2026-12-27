@@ -1,0 +1,32 @@
+{
+  "zero-shot": {
+    "seconds": 127.4,
+    "batch_size": 16,
+    "peak_gpu_gb": 6.66,
+    "gpu": "Tesla T4"
+  },
+  "few-shot": {
+    "seconds": 315.0,
+    "batch_size": 16,
+    "peak_gpu_gb": 7.64,
+    "gpu": "Tesla T4"
+  },
+  "training": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "rows": 7858,
+    "epochs": 1,
+    "learning_rate": 0.0001,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "minutes_this_session": 88.8,
+    "continued_from_checkpoint": false,
+    "peak_gpu_gb": 11.51,
+    "gpu": "Tesla T4"
+  },
+  "QLoRA": {
+    "seconds": 157.7,
+    "batch_size": 16,
+    "peak_gpu_gb": 7.18,
+    "gpu": "Tesla T4"
+  }
+}

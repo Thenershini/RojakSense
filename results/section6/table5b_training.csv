@@ -1,0 +1,3 @@
+Model,Training minutes,Peak GPU memory (GB),GPU,Note
+Qwen,83.2,12.72,Tesla T4,
+Llama,88.8,11.51,Tesla T4,
